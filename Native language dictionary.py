@@ -9,6 +9,7 @@ ENGLISH_WORDS = [
 
 LANGUAGE_WORDS = {
     "Yoruba": ["ènìyàn", "orúkọ", "ojú", "ahọ́n", "ọwọ́", "ẹ̀jẹ̀", "omi", "iná", "òrùn", "òkúta", "ajá", "ọ̀kan", "méjì", "èmi", "ìwọ", "mu", "rí", "kú", "wá", "ọmọ"],
+    "Igbo": ["mmadụ", "aha", "anya", "ire", "aka", "ọbara", "mmiri", "ọkụ", "anyanwụ", "nkume", "nkịta", "otu", "abụọ", "m", "gị", "ṅụọ", "hụ", "nwụọ", "bịa", "nwa"],
     
 }
 
