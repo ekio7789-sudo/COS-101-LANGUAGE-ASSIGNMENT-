@@ -11,7 +11,7 @@ LANGUAGE_WORDS = {
     "Yoruba": ["ènìyàn", "orúkọ", "ojú", "ahọ́n", "ọwọ́", "ẹ̀jẹ̀", "omi", "iná", "òrùn", "òkúta", "ajá", "ọ̀kan", "méjì", "èmi", "ìwọ", "mu", "rí", "kú", "wá", "ọmọ"],
     "Igbo": ["mmadụ", "aha", "anya", "ire", "aka", "ọbara", "mmiri", "ọkụ", "anyanwụ", "nkume", "nkịta", "otu", "abụọ", "m", "gị", "ṅụọ", "hụ", "nwụọ", "bịa", "nwa"],
     "Idoma": ["ocE", "Le", "ikpweyi", "igbkE5i", "abo", "oi", "eNkpo", "Ola", "Eno", "Eco", "ewo", "ekpo", "Epa", "ami", "owo", "e5ogwa", "oma", "oekwu", "wa", "oyi"],
-    
+    "Hausa" ["muutum","suna","ido","harshe","hannu","jini","ruwa","wuta","rana","dutse","kare","daya","biyu","ni","kai","sha","gani","mutu","zo","yaro"},
 }
 
 
